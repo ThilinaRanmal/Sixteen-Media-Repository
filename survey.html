@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Survey</title>
+</head>
+<body>
+    <h1>Please Answer These Three Questions</h1>
+    <form action="success.html" method="POST">
+        <fieldset>
+            <legend>Income</legend>
+            <label for="income">What is your income range?</label>
+            <select name="income" id="income" required>
+                <option value="" disabled selected>Select an option</option>
+                <option value="0">&lt;$20,000</option>
+                <option value="20000">$20,000 - $40,000</option>
+                <option value="40000">$40,000 - $80,000</option>
+                <option value="80000">&gt;$80,000</option>
+            </select>
+        </fieldset>
+        <br>
+
+        <fieldset>
+            <legend>Employment</legend>
+            <label for="employment">What is your employment status?</label>
+            <select name="employment" id="employment" required>
+                <option value="" disabled selected>Select an option</option>
+                <option value="fulltime">Full Time</option>
+                <option value="parttime">Part Time</option>
+                <option value="selfemployed">Self-Employed</option>
+                <option value="retired">Retired</option>
+                <option value="other">Other</option>
+            </select>
+        </fieldset>
+        <br>
+
+        <fieldset>
+            <legend>Contact</legend>
+            <label for="phone">What is your US phone number?</label>
+            <input type="tel" id="phone" name="phone" placeholder="e.g., 123-456-7890" 
+                   pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" required>
+            <small>Format: 123-456-7890</small>
+        </fieldset>
+        <br>
+
+        <button type="submit">Submit Survey</button>
+    </form>
+</body>
+</html>
